@@ -5,7 +5,7 @@ on:
   pull_request:
     branches: [ main, master ]
   schedule:
-    - cron: '0 22 * * *' # everyday 10PMM
+    - cron: '0 22 * * *' # everyday 10PMMM
 
 jobs:
   test:
