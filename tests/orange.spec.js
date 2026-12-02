@@ -21,9 +21,9 @@ test('login invalid password', async ({ page }) => {
   await page.getByRole('textbox', { name: 'Username' }).press('CapsLock');
   await page.getByRole('textbox', { name: 'Username' }).fill('A');
   await page.getByRole('textbox', { name: 'Username' }).press('CapsLock');
-  await page.getByRole('textbox', { name: 'Username' }).fill('Admin');
+  await page.getByRole('textbox', { name: 'Username' }).fill(process.env.Username);
   await page.getByRole('textbox', { name: 'Password' }).click();
-  await page.getByRole('textbox', { name: 'Password' }).fill('test');
+  await page.getByRole('textbox', { name: 'Password' }).fill(process.env.Password);
   await page.getByRole('button', { name: 'Login' }).click();
   await expect(page.getByText('Invalid credentials')).toBeVisible();
 });
