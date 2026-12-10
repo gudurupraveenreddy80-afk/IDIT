@@ -4,20 +4,17 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
-  schedule:
-    - cron: '0 22 * * *' # everyday 10PMMM
-
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest  #windows-latest #macos-latest
+    runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
       with:
         node-version: lts/*
     - name: Install dependencies
-      run: npm ci  # npm install should run when package-lock.json is not present or when package.json is not pushed or ignored
+      run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright tests
