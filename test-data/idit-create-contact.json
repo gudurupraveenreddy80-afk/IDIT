@@ -1,0 +1,38 @@
+{
+  "baseUrl": "https://idit-main-ciqa.swed.sapiensaiplatform.com/idit-web/web-framework/login.do",
+  "login": { "username": "Administrator" },
+  "contact": {
+    "personType": "Person",
+    "lastName": "Mercer",
+    "firstName": "Daniel",
+    "language": "English - US",
+    "fleetAccountManager": "Administrator",
+    "dateOfBirth": "14/05/1985",
+    "gender": "Male",
+    "subtype": "Notary",
+    "contactRole": "Insured",
+    "telephoneType": "Mobile",
+    "countryCode": "32",
+    "areaCode": "555",
+    "telephoneNumber": "1234567"
+  },
+  "additionalData": {
+    "vatType": "VAT Taxable",
+    "numberOfChildren": "2",
+    "placeOfBirth": "Sweden",
+    "nationality": "Sweden",
+    "profession": "Farmer",
+    "education": "No information",
+    "residenceCountry": "Sweden",
+    "clientParticipatesInDebtManagement": "Yes"
+  },
+  "identifier": {
+    "type": "IDENTITY_CODE",
+    "value": "198505141234",
+    "country": "Estonia"
+  },
+  "result": {
+    "contactId": "38",
+    "successMessage": "Contact Daniel Mercer Saved Successfully"
+  }
+}
