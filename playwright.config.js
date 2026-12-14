@@ -1,5 +1,7 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+import os from 'os';
+import path from 'path';
 
 /**
  * Read environment variables from file.
@@ -17,6 +19,8 @@ export default defineConfig({
     timeout:20000
   },
   testDir: './tests',
+  // Keep traces/videos outside the project so VS Code, OneDrive or antivirus don't lock them mid-run
+  outputDir: path.join(os.tmpdir(), 'pw-output'),
   /* Run tests in files in parallel */
   fullyParallel: true,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
