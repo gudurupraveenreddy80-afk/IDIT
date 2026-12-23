@@ -1,0 +1,14 @@
+{
+  "baseUrl": "https://www.flipkart.com",
+  "searches": [
+    {
+      "term": "iPhone 18 burgundy",
+      "expectedInResults": "iPhone 18"
+    },
+    {
+      "term": "Samsung Galaxy S26 Ultra",
+      "expectedInResults": "Galaxy S26 Ultra"
+      
+    }
+  ]
+}
