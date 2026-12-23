@@ -1,5 +1,5 @@
 const { test, expect } = require('@playwright/test');
-const data = require('../test-data/flipkart-search.json');
+const data = require('../../test-data/flipkart-search.json');
 
 for (const search of data.searches) {
   test(`Flipkart - search for "${search.term}"`, async ({ page, context }) => {

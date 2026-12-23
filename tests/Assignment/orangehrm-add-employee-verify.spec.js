@@ -1,6 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
-import creds from '../testdata/login1.json'
+import creds from '../../testdata/login1.json'
 
 const employees={
     emp1: {firstName:"Raju",lastName:"Kumar"},
